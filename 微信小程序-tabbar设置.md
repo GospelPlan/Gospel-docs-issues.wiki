@@ -17,6 +17,7 @@ tabbar可以设置小程序的底部菜单栏
 
 ![](http://i64.tinypic.com/30af2p0.png)
 
+![](http://i67.tinypic.com/avpqi0.png)
 
 配置项解释请查看微信官方文档：https://mp.weixin.qq.com/debug/wxadoc/dev/framework/config.html?t=2017112
 
