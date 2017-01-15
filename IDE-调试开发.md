@@ -27,4 +27,4 @@ Gospel目前支持两种调试方式：
 
 ![](http://i1.piimg.com/4851/2725f0d3b2e12d4a.png)
 
-Gospel暂时还不支持debug。
+Gospel暂时还不支持断点调试等高级debug功能。
